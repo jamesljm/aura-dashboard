@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Dashboard - Premium Developer Workspace</title>
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-gradient-mesh"></div>
+  <div class="bg-glow-orb orb-1"></div>
+  <div class="bg-glow-orb orb-2"></div>
+
+  <!-- Main Container -->
+  <main class="dashboard-container">
+    <!-- Header Section -->
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1 id="greeting-text">Welcome back</h1>
+        <p id="quote-text" class="quote-subtext">"The best way to predict the future is to invent it."</p>
+      </div>
+      <div class="header-right">
+        <div class="clock-widget">
+          <span id="clock-time">00:00:00</span>
+          <span id="clock-date">Monday, July 13</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Grid Layout -->
+    <section class="dashboard-grid">
+      <!-- Card 1: Pomodoro Timer -->
+      <article class="dashboard-card card-pomodoro">
+        <div class="card-header">
+          <div class="card-icon">⏱️</div>
+          <h2>Focus Flow</h2>
+        </div>
+        <div class="card-body">
+          <div class="timer-display">
+            <span id="timer-minutes">25</span>:<span id="timer-seconds">00</span>
+          </div>
+          <div class="timer-modes">
+            <button id="mode-focus" class="mode-btn active">Focus</button>
+            <button id="mode-break" class="mode-btn">Break</button>
+          </div>
+          <div class="timer-controls">
+            <button id="timer-start" class="btn btn-primary">Start</button>
+            <button id="timer-reset" class="btn btn-secondary">Reset</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2: Quick Notes -->
+      <article class="dashboard-card card-notes">
+        <div class="card-header">
+          <div class="card-icon">📝</div>
+          <h2>Scratchpad</h2>
+          <button id="clear-notes" class="btn-icon" title="Clear notes">🗑️</button>
+        </div>
+        <div class="card-body">
+          <textarea id="notes-area" placeholder="Jot down your thoughts, code snippets, or tasks. Auto-saves locally..."></textarea>
+          <div class="notes-footer">
+            <span id="char-count">0 characters</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: GitHub Profile Explorer -->
+      <article class="dashboard-card card-github">
+        <div class="card-header">
+          <div class="card-icon">🐙</div>
+          <h2>GitHub Explorer</h2>
+        </div>
+        <div class="card-body">
+          <div class="github-search">
+            <input type="text" id="github-username" placeholder="Enter username..." value="jamesljm">
+            <button id="github-search-btn" class="btn btn-primary">Search</button>
+          </div>
+          <div id="github-result" class="github-result-container">
+            <!-- Loading and Error messages or GitHub data will be injected here -->
+            <div class="github-profile-placeholder">
+              <p>Search a user to view profile details</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+      <p>Aura Dashboard &bull; Created with &hearts; in Antigravity</p>
+      <div id="deployment-badge" class="badge">Ready to Deploy</div>
+    </footer>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
